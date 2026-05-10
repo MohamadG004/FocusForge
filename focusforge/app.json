@@ -24,7 +24,7 @@
       "package": "com.yourcompany.focusforge"
     },
     "web": {
-      "favicon": "./assets/favicon.png",
+      "favicon": "./assets/focusforge.png",
       "bundler": "metro"
     },
     "plugins": [
